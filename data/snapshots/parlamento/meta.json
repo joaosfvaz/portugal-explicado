@@ -1,8 +1,8 @@
 {
-  "importedAt": "2026-11-30T19:37:30.255Z",
+  "importedAt": "2026-12-03T08:00:47.323Z",
   "legislature": "XVII",
   "legislatureStart": "2025-06-03",
-  "sourceUpdatedUpTo": "2026-11-27",
+  "sourceUpdatedUpTo": "2026-12-02",
   "parties": [
     {
       "acronym": "PSD",
@@ -56,98 +56,98 @@
     }
   ],
   "counts": {
-    "em-curso": 798,
-    "aprovada": 163,
-    "publicada": 566,
-    "rejeitada": 853,
+    "em-curso": 164,
+    "aprovada": 24,
+    "publicada": 11,
+    "rejeitada": 64,
     "vetada": 0,
-    "retirada": 29,
-    "nao-admitida": 5
+    "retirada": 2,
+    "nao-admitida": 1
   },
   "partyStats": {
-    "PAN": {
-      "authored": 315,
-      "finalVotes": {
-        "favor": 227,
-        "contra": 20,
-        "abstencao": 41
-      }
-    },
-    "L": {
-      "authored": 316,
-      "finalVotes": {
-        "favor": 205,
-        "contra": 39,
-        "abstencao": 52
-      }
-    },
-    "JPP": {
-      "authored": 104,
-      "finalVotes": {
-        "favor": 257,
-        "contra": 9,
-        "abstencao": 28
-      }
-    },
-    "PCP": {
-      "authored": 261,
-      "finalVotes": {
-        "favor": 116,
-        "contra": 99,
-        "abstencao": 81
-      }
-    },
-    "CH": {
-      "authored": 490,
-      "finalVotes": {
-        "favor": 243,
-        "contra": 20,
-        "abstencao": 33
-      }
-    },
     "PSD": {
-      "authored": 90,
+      "authored": 17,
       "finalVotes": {
-        "favor": 159,
-        "contra": 61,
-        "abstencao": 76
-      }
-    },
-    "PS": {
-      "authored": 235,
-      "finalVotes": {
-        "favor": 235,
-        "contra": 21,
-        "abstencao": 40
-      }
-    },
-    "IL": {
-      "authored": 154,
-      "finalVotes": {
-        "favor": 194,
-        "contra": 27,
-        "abstencao": 75
+        "favor": 3,
+        "contra": 1,
+        "abstencao": 1
       }
     },
     "CDS-PP": {
-      "authored": 90,
+      "authored": 3,
       "finalVotes": {
-        "favor": 168,
-        "contra": 52,
-        "abstencao": 76
+        "favor": 3,
+        "contra": 1,
+        "abstencao": 1
+      }
+    },
+    "CH": {
+      "authored": 30,
+      "finalVotes": {
+        "favor": 4,
+        "contra": 1,
+        "abstencao": 0
+      }
+    },
+    "IL": {
+      "authored": 20,
+      "finalVotes": {
+        "favor": 2,
+        "contra": 1,
+        "abstencao": 2
+      }
+    },
+    "L": {
+      "authored": 40,
+      "finalVotes": {
+        "favor": 3,
+        "contra": 1,
+        "abstencao": 1
+      }
+    },
+    "PCP": {
+      "authored": 43,
+      "finalVotes": {
+        "favor": 3,
+        "contra": 2,
+        "abstencao": 0
       }
     },
     "BE": {
-      "authored": 214,
+      "authored": 31,
       "finalVotes": {
-        "favor": 186,
-        "contra": 53,
-        "abstencao": 40
+        "favor": 3,
+        "contra": 1,
+        "abstencao": 1
+      }
+    },
+    "PAN": {
+      "authored": 18,
+      "finalVotes": {
+        "favor": 2,
+        "contra": 1,
+        "abstencao": 0
+      }
+    },
+    "PS": {
+      "authored": 22,
+      "finalVotes": {
+        "favor": 3,
+        "contra": 0,
+        "abstencao": 2
+      }
+    },
+    "JPP": {
+      "authored": 28,
+      "finalVotes": {
+        "favor": 4,
+        "contra": 0,
+        "abstencao": 1
       }
     }
   },
-  "finalVotesCounted": 300,
-  "totalInitiatives": 2414,
+  "finalVotesCounted": 5,
+  "totalInitiatives": 266,
   "sources": [
     {
       "title": "Assembleia da República, Dados Abertos: Iniciativas",

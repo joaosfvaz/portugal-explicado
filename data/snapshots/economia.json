@@ -1,10 +1,10 @@
 {
-  "importedAt": "2026-11-30T19:37:36.398Z",
+  "importedAt": "2026-12-03T08:01:00.283Z",
   "indicators": [
     {
       "slug": "crescimento-pib",
-      "importedAt": "2026-11-30T19:37:30.617Z",
-      "sourceUpdatedAt": "2026-11-27T23:00:00+0100",
+      "importedAt": "2026-12-03T08:00:47.729Z",
+      "sourceUpdatedAt": "2026-12-02T23:00:00+0100",
       "series": {
         "PT": [
           {
@@ -208,8 +208,8 @@
     },
     {
       "slug": "crescimento-pib-trimestral",
-      "importedAt": "2026-11-30T19:37:31.160Z",
-      "sourceUpdatedAt": "2026-11-30T11:00:00+0100",
+      "importedAt": "2026-12-03T08:00:48.901Z",
+      "sourceUpdatedAt": "2026-12-01T23:00:00+0100",
       "series": {
         "PT": [
           {
@@ -593,7 +593,7 @@
     },
     {
       "slug": "pib-per-capita",
-      "importedAt": "2026-11-30T19:37:31.872Z",
+      "importedAt": "2026-12-03T08:00:50.473Z",
       "sourceUpdatedAt": "2026-07-09T23:00:00+0200",
       "series": {
         "PT": [
@@ -750,8 +750,8 @@
     },
     {
       "slug": "inflacao",
-      "importedAt": "2026-11-30T19:37:32.038Z",
-      "sourceUpdatedAt": "2026-11-18T11:00:00+0100",
+      "importedAt": "2026-12-03T08:00:51.551Z",
+      "sourceUpdatedAt": "2026-12-01T11:00:00+0100",
       "series": {
         "PT": [
           {
@@ -985,6 +985,10 @@
           {
             "period": "2026-10",
             "value": 3.9
+          },
+          {
+            "period": "2026-11",
+            "value": 3.4
           }
         ],
         "ES": [
@@ -1219,6 +1223,10 @@
           {
             "period": "2026-10",
             "value": 4.9
+          },
+          {
+            "period": "2026-11",
+            "value": 4.1
           }
         ],
         "EU27_2020": [
@@ -1459,7 +1467,7 @@
     },
     {
       "slug": "inflacao-anual",
-      "importedAt": "2026-11-30T19:37:32.205Z",
+      "importedAt": "2026-12-03T08:00:52.673Z",
       "sourceUpdatedAt": "2026-02-06T23:00:00+0100",
       "series": {
         "PT": [
@@ -1664,8 +1672,8 @@
     },
     {
       "slug": "gasoleo",
-      "importedAt": "2026-11-30T19:37:32.373Z",
-      "sourceUpdatedAt": "2026-11-23",
+      "importedAt": "2026-12-03T08:00:53.887Z",
+      "sourceUpdatedAt": "2026-11-30",
       "series": {
         "PT": [
           {
@@ -5059,6 +5067,10 @@
           {
             "period": "2026-11-23",
             "value": 2.04
+          },
+          {
+            "period": "2026-11-30",
+            "value": 1.986
           }
         ],
         "ES": [
@@ -8449,6 +8461,10 @@
           {
             "period": "2026-11-23",
             "value": 1.792
+          },
+          {
+            "period": "2026-11-30",
+            "value": 1.731
           }
         ],
         "EU27_2020": [
@@ -11834,7 +11850,7 @@
           },
           {
             "period": "2026-11-09",
-            "value": 2.094
+            "value": 2.095
           },
           {
             "period": "2026-11-16",
@@ -11843,21 +11859,25 @@
           {
             "period": "2026-11-23",
             "value": 2
+          },
+          {
+            "period": "2026-11-30",
+            "value": 1.955
           }
         ]
       },
       "latestDaily": {
-        "date": "2026-11-29",
-        "value": 2.031,
-        "stations": 1619,
+        "date": "2026-12-02",
+        "value": 1.981,
+        "stations": 1618,
         "source": "DGEG, Preços dos Combustíveis Online",
         "sourceUrl": "https://precoscombustiveis.dgeg.gov.pt/"
       }
     },
     {
       "slug": "gasolina-95",
-      "importedAt": "2026-11-30T19:37:33.398Z",
-      "sourceUpdatedAt": "2026-11-23",
+      "importedAt": "2026-12-03T08:00:56.314Z",
+      "sourceUpdatedAt": "2026-11-30",
       "series": {
         "PT": [
           {
@@ -15251,6 +15271,10 @@
           {
             "period": "2026-11-23",
             "value": 1.856
+          },
+          {
+            "period": "2026-11-30",
+            "value": 1.823
           }
         ],
         "ES": [
@@ -18637,6 +18661,10 @@
           {
             "period": "2026-11-23",
             "value": 1.56
+          },
+          {
+            "period": "2026-11-30",
+            "value": 1.497
           }
         ],
         "EU27_2020": [
@@ -22022,7 +22050,7 @@
           },
           {
             "period": "2026-11-09",
-            "value": 1.872
+            "value": 1.87
           },
           {
             "period": "2026-11-16",
@@ -22031,12 +22059,16 @@
           {
             "period": "2026-11-23",
             "value": 1.778
+          },
+          {
+            "period": "2026-11-30",
+            "value": 1.745
           }
         ]
       },
       "latestDaily": {
-        "date": "2026-11-29",
-        "value": 1.848,
+        "date": "2026-12-02",
+        "value": 1.819,
         "stations": 1728,
         "source": "DGEG, Preços dos Combustíveis Online",
         "sourceUrl": "https://precoscombustiveis.dgeg.gov.pt/"
@@ -22044,8 +22076,8 @@
     },
     {
       "slug": "gpl-auto",
-      "importedAt": "2026-11-30T19:37:33.852Z",
-      "sourceUpdatedAt": "2026-11-23",
+      "importedAt": "2026-12-03T08:00:57.018Z",
+      "sourceUpdatedAt": "2026-11-30",
       "series": {
         "PT": [
           {
@@ -25439,6 +25471,10 @@
           {
             "period": "2026-11-23",
             "value": 1.032
+          },
+          {
+            "period": "2026-11-30",
+            "value": 1.036
           }
         ],
         "ES": [
@@ -28829,6 +28865,10 @@
           {
             "period": "2026-11-23",
             "value": 1.141
+          },
+          {
+            "period": "2026-11-30",
+            "value": 1.142
           }
         ],
         "EU27_2020": [
@@ -32223,21 +32263,25 @@
           {
             "period": "2026-11-23",
             "value": 0.953
+          },
+          {
+            "period": "2026-11-30",
+            "value": 0.944
           }
         ]
       },
       "latestDaily": {
-        "date": "2026-11-29",
-        "value": 1.035,
-        "stations": 260,
+        "date": "2026-12-02",
+        "value": 1.036,
+        "stations": 258,
         "source": "DGEG, Preços dos Combustíveis Online",
         "sourceUrl": "https://precoscombustiveis.dgeg.gov.pt/"
       }
     },
     {
       "slug": "desemprego",
-      "importedAt": "2026-11-30T19:37:34.035Z",
-      "sourceUpdatedAt": "2026-11-24T11:00:00+0100",
+      "importedAt": "2026-12-03T08:00:57.413Z",
+      "sourceUpdatedAt": "2026-12-02T11:00:00+0100",
       "series": {
         "PT": [
           {
@@ -32250,7 +32294,7 @@
           },
           {
             "period": "2019-03",
-            "value": 6.8
+            "value": 6.7
           },
           {
             "period": "2019-04",
@@ -32290,7 +32334,7 @@
           },
           {
             "period": "2020-01",
-            "value": 7
+            "value": 6.9
           },
           {
             "period": "2020-02",
@@ -32558,7 +32602,7 @@
           },
           {
             "period": "2025-08",
-            "value": 5.8
+            "value": 5.9
           },
           {
             "period": "2025-09",
@@ -32610,7 +32654,11 @@
           },
           {
             "period": "2026-09",
-            "value": 5.6
+            "value": 5.5
+          },
+          {
+            "period": "2026-10",
+            "value": 5.7
           }
         ],
         "ES": [
@@ -32952,7 +33000,7 @@
           },
           {
             "period": "2026-01",
-            "value": 10.3
+            "value": 10.2
           },
           {
             "period": "2026-02",
@@ -32984,6 +33032,10 @@
           },
           {
             "period": "2026-09",
+            "value": 10.3
+          },
+          {
+            "period": "2026-10",
             "value": 10.3
           }
         ],
@@ -33359,13 +33411,17 @@
           {
             "period": "2026-09",
             "value": 6.2
+          },
+          {
+            "period": "2026-10",
+            "value": 6.2
           }
         ]
       }
     },
     {
       "slug": "salario-minimo",
-      "importedAt": "2026-11-30T19:37:34.197Z",
+      "importedAt": "2026-12-03T08:00:58.516Z",
       "sourceUpdatedAt": "2026-07-31T11:00:00+0200",
       "series": {
         "PT": [
@@ -33470,7 +33526,7 @@
     },
     {
       "slug": "divida-publica",
-      "importedAt": "2026-11-30T19:37:34.580Z",
+      "importedAt": "2026-12-03T08:00:58.883Z",
       "sourceUpdatedAt": "2026-10-21T11:00:00+0200",
       "series": {
         "PT": [
@@ -33675,7 +33731,7 @@
     },
     {
       "slug": "saldo-orcamental",
-      "importedAt": "2026-11-30T19:37:34.740Z",
+      "importedAt": "2026-12-03T08:00:59.032Z",
       "sourceUpdatedAt": "2026-10-21T11:00:00+0200",
       "series": {
         "PT": [
@@ -33880,7 +33936,7 @@
     },
     {
       "slug": "juros-divida",
-      "importedAt": "2026-11-30T19:37:35.364Z",
+      "importedAt": "2026-12-03T08:00:59.175Z",
       "sourceUpdatedAt": "2026-11-30T17:00:00Z",
       "series": {
         "PT": [
@@ -34265,7 +34321,7 @@
     },
     {
       "slug": "precos-habitacao",
-      "importedAt": "2026-11-30T19:37:35.852Z",
+      "importedAt": "2026-12-03T08:00:59.753Z",
       "sourceUpdatedAt": "2026-10-01T11:00:00+0200",
       "series": {
         "PT": [
@@ -34638,8 +34694,8 @@
     },
     {
       "slug": "juro-credito-habitacao",
-      "importedAt": "2026-11-30T19:37:36.003Z",
-      "sourceUpdatedAt": "2026-11-02T10:30:00Z",
+      "importedAt": "2026-12-03T08:00:59.902Z",
+      "sourceUpdatedAt": "2026-12-02T10:30:00Z",
       "series": {
         "PT": [
           {
@@ -35012,14 +35068,18 @@
           },
           {
             "period": "2026-09",
-            "value": 3.06
+            "value": 3.08
+          },
+          {
+            "period": "2026-10",
+            "value": 3.12
           }
         ]
       }
     },
     {
       "slug": "populacao",
-      "importedAt": "2026-11-30T19:37:36.239Z",
+      "importedAt": "2026-12-03T08:01:00.136Z",
       "sourceUpdatedAt": "2026-11-26T11:00:00+0100",
       "series": {
         "PT": [
