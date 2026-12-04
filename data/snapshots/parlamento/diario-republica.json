@@ -1,7 +1,51 @@
 {
-  "importedAt": "2026-12-03T08:00:35.757Z",
+  "importedAt": "2026-12-04T15:12:22.505Z",
   "source": "https://files.diariodarepublica.pt/rss/serie1-html.xml",
   "acts": [
+    {
+      "title": "Resolução do Conselho de Ministros n.º 233/2026",
+      "actType": "Resolução do Conselho de Ministros",
+      "number": "233/2026",
+      "diarioDate": "2026-12-04",
+      "issuer": "Presidência do Conselho de Ministros",
+      "summary": "Autoriza o Exército a realizar a despesa com a aquisição de viaturas táticas médias 6×6.",
+      "url": "https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/233-2026-1202480780",
+      "pdfUrl": "https://files.diariodarepublica.pt/1s/2026/12/23500/0000200002.pdf",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "Resolução do Conselho de Ministros n.º 234/2026",
+      "actType": "Resolução do Conselho de Ministros",
+      "number": "234/2026",
+      "diarioDate": "2026-12-04",
+      "issuer": "Presidência do Conselho de Ministros",
+      "summary": "Reconhece a importância estratégica da candidatura portuguesa ao concurso EUROHPC/2026/OP/0008, promovido pela Empresa Comum Europeia para a Computação de Alto Desempenho (EuroHPC JU), para a construção de gigafábricas de inteligência artificial.",
+      "url": "https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/234-2026-1202480781",
+      "pdfUrl": "https://files.diariodarepublica.pt/1s/2026/12/23500/0000300004.pdf",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "Resolução do Conselho de Ministros n.º 235/2026",
+      "actType": "Resolução do Conselho de Ministros",
+      "number": "235/2026",
+      "diarioDate": "2026-12-04",
+      "issuer": "Presidência do Conselho de Ministros",
+      "summary": "Autoriza o Exército a realizar a despesa relativa à aquisição de Sistema Integrado de Guerra Eletrónica, no ano de 2026.",
+      "url": "https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/235-2026-1202480782",
+      "pdfUrl": "https://files.diariodarepublica.pt/1s/2026/12/23500/0000500006.pdf",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "title": "Resolução do Conselho de Ministros n.º 236/2026",
+      "actType": "Resolução do Conselho de Ministros",
+      "number": "236/2026",
+      "diarioDate": "2026-12-04",
+      "issuer": "Presidência do Conselho de Ministros",
+      "summary": "Altera a Resolução do Conselho de Ministros n.º 111/2025, de 17 de julho, que determina a realização dos estudos necessários relativos à localização escolhida para a instalação do novo campo de tiro da Força Aérea.",
+      "url": "https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/236-2026-1202480783",
+      "pdfUrl": "https://files.diariodarepublica.pt/1s/2026/12/23500/0000700007.pdf",
+      "firstSeen": "2026-12-04"
+    },
     {
       "title": "Portaria n.º 553/2026/1",
       "actType": "Portaria",
