@@ -1,7 +1,106 @@
 {
-  "importedAt": "2026-12-06T15:52:59.349Z",
+  "importedAt": "2026-12-07T20:01:55.089Z",
   "source": "https://files.diariodarepublica.pt/rss/serie1-html.xml",
   "acts": [
+    {
+      "title": "Acórdão do Tribunal Constitucional n.º 1007/2026",
+      "actType": "Acórdão do Tribunal Constitucional",
+      "number": "1007/2026",
+      "diarioDate": "2026-12-07",
+      "issuer": "Tribunal Constitucional",
+      "summary": "Declara a inconstitucionalidade, com força obrigatória geral, da norma da alínea g) do n.º 1 do artigo 22.º da Portaria n.º 314-B/2010, de 14 de junho, na redação introduzida pela Portaria n.º 1296-A/2010, de 20 de dezembro (define o modo de utilização do dispositivo eletrónico de matrícula para efeitos de cobrança eletrónica de portagens).",
+      "url": "https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/1007-2026-1202480846",
+      "pdfUrl": "https://files.diariodarepublica.pt/1s/2026/12/23600/0002400035.pdf",
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "title": "Decreto-Lei n.º 220/2026",
+      "actType": "Decreto-Lei",
+      "number": "220/2026",
+      "diarioDate": "2026-12-07",
+      "issuer": "Presidência do Conselho de Ministros",
+      "summary": "Assegura a execução, na ordem jurídica interna, do disposto no Regulamento (UE) 2023/2405, relativo à garantia de condições de concorrência equitativas para um transporte aéreo sustentável.",
+      "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2026-1202480842",
+      "pdfUrl": "https://files.diariodarepublica.pt/1s/2026/12/23600/0000600017.pdf",
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "title": "Decreto-Lei n.º 221/2026",
+      "actType": "Decreto-Lei",
+      "number": "221/2026",
+      "diarioDate": "2026-12-07",
+      "issuer": "Presidência do Conselho de Ministros",
+      "summary": "Altera o Decreto-Lei n.º 31/2023, de 5 de maio, que consagra a autonomia administrativa e financeira do Conselho Superior dos Tribunais Administrativos e Fiscais e define a organização dos seus serviços.",
+      "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-2026-1202480843",
+      "pdfUrl": "https://files.diariodarepublica.pt/1s/2026/12/23600/0001800020.pdf",
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "title": "Portaria n.º 563-A/2026/1",
+      "actType": "Portaria",
+      "number": "563-A/2026/1",
+      "diarioDate": "2026-12-07",
+      "issuer": "Agricultura e Mar",
+      "summary": "Terceira alteração à Portaria n.º 303-A/2024/1, de 26 de novembro, que estabelece o regime de aplicação dos apoios a conceder ao abrigo dos artigos 73.º, 74.º e 75.º do Regulamento (UE) 2021/2115, do Parlamento Europeu e do Conselho, no que se refere às tipologias C.2.2.1, «Prémio instalação Jovens Agricultores», e C.2.2.2, «Investimento produtivo Jovens Agricultores», da intervenção C.2.2, «Instalação de Jovens Agricultores», do domínio C.2, «Investimento e Rejuvenescimento», do eixo C, «Desenvolvimento Rural», do Plano Estratégico da Política Agrícola Comum para Portugal (PEPAC Portugal) e alterada pelas Portarias n.os 320-C/2026/1, de 31 de julho, e 426/2026/1, de 8 de setembro.",
+      "url": "https://diariodarepublica.pt/dr/detalhe/portaria/563-a-2026-1203143808",
+      "pdfUrl": "https://files.diariodarepublica.pt/1s/2026/12/23601/0000200023.pdf",
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "title": "Portaria n.º 563/2026/1",
+      "actType": "Portaria",
+      "number": "563/2026/1",
+      "diarioDate": "2026-12-07",
+      "issuer": "Finanças e Agricultura e Mar",
+      "summary": "Estabelece as regras de apoio à compensação pela quebra de rendimentos de produção da atividade pecuária, pela morte de ovinos, no âmbito do surto de língua azul, no período de 1 de junho de 2025 a 16 de janeiro de 2026.",
+      "url": "https://diariodarepublica.pt/dr/detalhe/portaria/563-2026-1202480845",
+      "pdfUrl": "https://files.diariodarepublica.pt/1s/2026/12/23600/0002300023.pdf",
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "title": "Resolução da Assembleia da República n.º 292/2026",
+      "actType": "Resolução da Assembleia da República",
+      "number": "292/2026",
+      "diarioDate": "2026-12-07",
+      "issuer": "Assembleia da República",
+      "summary": "Recomenda ao Governo o reforço da saúde e dos direitos das mulheres na menopausa.",
+      "url": "https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/292-2026-1202480839",
+      "pdfUrl": "https://files.diariodarepublica.pt/1s/2026/12/23600/0000300003.pdf",
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "title": "Resolução da Assembleia da República n.º 293/2026",
+      "actType": "Resolução da Assembleia da República",
+      "number": "293/2026",
+      "diarioDate": "2026-12-07",
+      "issuer": "Assembleia da República",
+      "summary": "Recomenda ao Governo a análise e o reforço da rede de centros de recolha oficial de animais de companhia.",
+      "url": "https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/293-2026-1202480840",
+      "pdfUrl": "https://files.diariodarepublica.pt/1s/2026/12/23600/0000400004.pdf",
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "title": "Resolução da Assembleia da República n.º 294/2026",
+      "actType": "Resolução da Assembleia da República",
+      "number": "294/2026",
+      "diarioDate": "2026-12-07",
+      "issuer": "Assembleia da República",
+      "summary": "Recomenda ao Governo a redução dos sobrecustos da insularidade no custo de vida nas regiões autónomas.",
+      "url": "https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/294-2026-1202480841",
+      "pdfUrl": "https://files.diariodarepublica.pt/1s/2026/12/23600/0000500005.pdf",
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "title": "Resolução do Conselho de Ministros n.º 237/2026",
+      "actType": "Resolução do Conselho de Ministros",
+      "number": "237/2026",
+      "diarioDate": "2026-12-07",
+      "issuer": "Presidência do Conselho de Ministros",
+      "summary": "Autoriza a realização da despesa relativa à celebração de contratos-programa com instituições de ensino superior para o financiamento de cursos de profissionalização em serviço.",
+      "url": "https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/237-2026-1202480844",
+      "pdfUrl": "https://files.diariodarepublica.pt/1s/2026/12/23600/0002100022.pdf",
+      "firstSeen": "2026-12-07"
+    },
     {
       "title": "Portaria n.º 562-A/2026/1",
       "actType": "Portaria",
