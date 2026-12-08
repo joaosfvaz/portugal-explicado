@@ -1,5 +1,5 @@
 {
-  "importedAt": "2026-12-07T20:01:55.089Z",
+  "importedAt": "2026-12-08T18:55:15.395Z",
   "source": "https://files.diariodarepublica.pt/rss/serie1-html.xml",
   "acts": [
     {
@@ -89,6 +89,17 @@
       "url": "https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/294-2026-1202480841",
       "pdfUrl": "https://files.diariodarepublica.pt/1s/2026/12/23600/0000500005.pdf",
       "firstSeen": "2026-12-07"
+    },
+    {
+      "title": "Resolução do Conselho de Ministros n.º 237-A/2026",
+      "actType": "Resolução do Conselho de Ministros",
+      "number": "237-A/2026",
+      "diarioDate": "2026-12-07",
+      "issuer": "Presidência do Conselho de Ministros",
+      "summary": "Reconhece a situação excecional na gestão das lamas de estações de tratamento de águas residuais.",
+      "url": "https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/237-a-2026-1203143816",
+      "pdfUrl": "https://files.diariodarepublica.pt/1s/2026/12/23602/0000200003.pdf",
+      "firstSeen": "2026-12-08"
     },
     {
       "title": "Resolução do Conselho de Ministros n.º 237/2026",
