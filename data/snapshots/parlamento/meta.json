@@ -1,5 +1,5 @@
 {
-  "importedAt": "2026-12-08T18:55:37.915Z",
+  "importedAt": "2026-12-09T21:30:43.491Z",
   "legislature": "XVII",
   "legislatureStart": "2025-06-03",
   "sourceUpdatedUpTo": "2026-12-09",
@@ -65,6 +65,70 @@
     "nao-admitida": 8
   },
   "partyStats": {
+    "PCP": {
+      "authored": 269,
+      "finalVotes": {
+        "favor": 116,
+        "contra": 99,
+        "abstencao": 82
+      }
+    },
+    "JPP": {
+      "authored": 106,
+      "finalVotes": {
+        "favor": 258,
+        "contra": 9,
+        "abstencao": 28
+      }
+    },
+    "CH": {
+      "authored": 494,
+      "finalVotes": {
+        "favor": 243,
+        "contra": 20,
+        "abstencao": 33
+      }
+    },
+    "BE": {
+      "authored": 232,
+      "finalVotes": {
+        "favor": 186,
+        "contra": 53,
+        "abstencao": 41
+      }
+    },
+    "L": {
+      "authored": 326,
+      "finalVotes": {
+        "favor": 206,
+        "contra": 39,
+        "abstencao": 52
+      }
+    },
+    "PAN": {
+      "authored": 322,
+      "finalVotes": {
+        "favor": 228,
+        "contra": 20,
+        "abstencao": 41
+      }
+    },
+    "IL": {
+      "authored": 156,
+      "finalVotes": {
+        "favor": 195,
+        "contra": 27,
+        "abstencao": 75
+      }
+    },
+    "PS": {
+      "authored": 242,
+      "finalVotes": {
+        "favor": 236,
+        "contra": 21,
+        "abstencao": 40
+      }
+    },
     "PSD": {
       "authored": 93,
       "finalVotes": {
@@ -79,70 +143,6 @@
         "favor": 169,
         "contra": 52,
         "abstencao": 76
-      }
-    },
-    "CH": {
-      "authored": 494,
-      "finalVotes": {
-        "favor": 243,
-        "contra": 20,
-        "abstencao": 33
-      }
-    },
-    "IL": {
-      "authored": 156,
-      "finalVotes": {
-        "favor": 195,
-        "contra": 27,
-        "abstencao": 75
-      }
-    },
-    "L": {
-      "authored": 326,
-      "finalVotes": {
-        "favor": 206,
-        "contra": 39,
-        "abstencao": 52
-      }
-    },
-    "PCP": {
-      "authored": 269,
-      "finalVotes": {
-        "favor": 116,
-        "contra": 99,
-        "abstencao": 82
-      }
-    },
-    "BE": {
-      "authored": 232,
-      "finalVotes": {
-        "favor": 186,
-        "contra": 53,
-        "abstencao": 41
-      }
-    },
-    "PAN": {
-      "authored": 322,
-      "finalVotes": {
-        "favor": 228,
-        "contra": 20,
-        "abstencao": 41
-      }
-    },
-    "PS": {
-      "authored": 242,
-      "finalVotes": {
-        "favor": 236,
-        "contra": 21,
-        "abstencao": 40
-      }
-    },
-    "JPP": {
-      "authored": 106,
-      "finalVotes": {
-        "favor": 258,
-        "contra": 9,
-        "abstencao": 28
       }
     }
   },

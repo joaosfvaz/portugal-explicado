@@ -1,7 +1,29 @@
 {
-  "importedAt": "2026-12-08T18:55:15.395Z",
+  "importedAt": "2026-12-09T21:30:12.059Z",
   "source": "https://files.diariodarepublica.pt/rss/serie1-html.xml",
   "acts": [
+    {
+      "title": "Decreto-Lei n.º 222/2026",
+      "actType": "Decreto-Lei",
+      "number": "222/2026",
+      "diarioDate": "2026-12-09",
+      "issuer": "Presidência do Conselho de Ministros",
+      "summary": "Estabelece o recurso obrigatório ao leilão eletrónico no âmbito da venda judicial, regulando ainda as hipóteses em que é admissível o recurso a outras modalidades de venda.",
+      "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2026-1202922852",
+      "pdfUrl": "https://files.diariodarepublica.pt/1s/2026/12/23700/0000200008.pdf",
+      "firstSeen": "2026-12-09"
+    },
+    {
+      "title": "Resolução do Conselho de Ministros n.º 238/2026",
+      "actType": "Resolução do Conselho de Ministros",
+      "number": "238/2026",
+      "diarioDate": "2026-12-09",
+      "issuer": "Presidência do Conselho de Ministros",
+      "summary": "Altera a Resolução do Conselho de Ministros n.º 32/2021, de 24 de março, que autoriza a Universidade de Coimbra a reprogramar a despesa prevista no contrato de empreitada da obra pública de construção das instalações do MIA Portugal ― Centro de Excelência em Investigação do Envelhecimento.",
+      "url": "https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/238-2026-1202922853",
+      "pdfUrl": "https://files.diariodarepublica.pt/1s/2026/12/23700/0000900010.pdf",
+      "firstSeen": "2026-12-09"
+    },
     {
       "title": "Acórdão do Tribunal Constitucional n.º 1007/2026",
       "actType": "Acórdão do Tribunal Constitucional",
