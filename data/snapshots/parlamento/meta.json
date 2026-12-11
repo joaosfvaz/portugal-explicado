@@ -1,8 +1,8 @@
 {
-  "importedAt": "2026-12-10T23:18:28.471Z",
+  "importedAt": "2026-12-11T23:50:30.619Z",
   "legislature": "XVII",
   "legislatureStart": "2025-06-03",
-  "sourceUpdatedUpTo": "2026-12-10",
+  "sourceUpdatedUpTo": "2026-12-16",
   "parties": [
     {
       "acronym": "PSD",
@@ -12,7 +12,7 @@
     {
       "acronym": "CH",
       "name": "Chega",
-      "seats": 60
+      "seats": 59
     },
     {
       "acronym": "PS",
@@ -50,104 +50,109 @@
       "seats": 1
     },
     {
+      "acronym": "Ninsc",
+      "name": "Ninsc",
+      "seats": 1
+    },
+    {
       "acronym": "PAN",
       "name": "Pessoas-Animais-Natureza",
       "seats": 1
     }
   ],
   "counts": {
-    "em-curso": 814,
-    "aprovada": 170,
-    "publicada": 570,
-    "rejeitada": 887,
+    "em-curso": 799,
+    "aprovada": 164,
+    "publicada": 581,
+    "rejeitada": 899,
     "vetada": 0,
     "retirada": 30,
     "nao-admitida": 8
   },
   "partyStats": {
-    "PCP": {
-      "authored": 270,
+    "PS": {
+      "authored": 242,
       "finalVotes": {
-        "favor": 116,
-        "contra": 99,
-        "abstencao": 82
-      }
-    },
-    "BE": {
-      "authored": 232,
-      "finalVotes": {
-        "favor": 186,
-        "contra": 53,
-        "abstencao": 41
+        "favor": 242,
+        "contra": 23,
+        "abstencao": 40
       }
     },
     "JPP": {
       "authored": 106,
       "finalVotes": {
-        "favor": 258,
+        "favor": 264,
         "contra": 9,
-        "abstencao": 28
+        "abstencao": 30
       }
     },
-    "L": {
-      "authored": 326,
+    "BE": {
+      "authored": 232,
       "finalVotes": {
-        "favor": 206,
-        "contra": 39,
-        "abstencao": 52
+        "favor": 190,
+        "contra": 56,
+        "abstencao": 42
       }
     },
     "CH": {
-      "authored": 494,
+      "authored": 495,
       "finalVotes": {
-        "favor": 243,
+        "favor": 250,
         "contra": 20,
-        "abstencao": 33
+        "abstencao": 35
       }
     },
-    "PS": {
-      "authored": 242,
+    "PCP": {
+      "authored": 270,
       "finalVotes": {
-        "favor": 236,
-        "contra": 21,
-        "abstencao": 40
+        "favor": 117,
+        "contra": 103,
+        "abstencao": 85
       }
     },
     "PAN": {
       "authored": 322,
       "finalVotes": {
-        "favor": 228,
-        "contra": 20,
-        "abstencao": 41
+        "favor": 231,
+        "contra": 23,
+        "abstencao": 43
       }
     },
-    "PSD": {
-      "authored": 93,
+    "L": {
+      "authored": 326,
       "finalVotes": {
-        "favor": 160,
-        "contra": 61,
-        "abstencao": 76
+        "favor": 209,
+        "contra": 43,
+        "abstencao": 53
       }
     },
     "CDS-PP": {
       "authored": 90,
       "finalVotes": {
-        "favor": 169,
-        "contra": 52,
-        "abstencao": 76
+        "favor": 172,
+        "contra": 55,
+        "abstencao": 78
+      }
+    },
+    "PSD": {
+      "authored": 93,
+      "finalVotes": {
+        "favor": 164,
+        "contra": 63,
+        "abstencao": 78
       }
     },
     "IL": {
       "authored": 156,
       "finalVotes": {
-        "favor": 195,
-        "contra": 27,
-        "abstencao": 75
+        "favor": 198,
+        "contra": 28,
+        "abstencao": 78
       }
     }
   },
-  "finalVotesCounted": 301,
-  "totalInitiatives": 2479,
+  "finalVotesCounted": 309,
+  "totalInitiatives": 2481,
   "sources": [
     {
       "title": "Assembleia da República, Dados Abertos: Iniciativas",
