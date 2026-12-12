@@ -1,9 +1,9 @@
 {
-  "importedAt": "2026-12-11T23:50:36.933Z",
+  "importedAt": "2026-12-12T22:35:21.041Z",
   "indicators": [
     {
       "slug": "crescimento-pib",
-      "importedAt": "2026-12-11T23:50:31.022Z",
+      "importedAt": "2026-12-12T22:35:14.222Z",
       "sourceUpdatedAt": "2026-12-09T23:00:00+0100",
       "series": {
         "PT": [
@@ -208,7 +208,7 @@
     },
     {
       "slug": "crescimento-pib-trimestral",
-      "importedAt": "2026-12-11T23:50:31.645Z",
+      "importedAt": "2026-12-12T22:35:15.089Z",
       "sourceUpdatedAt": "2026-12-09T23:00:00+0100",
       "series": {
         "PT": [
@@ -593,7 +593,7 @@
     },
     {
       "slug": "pib-per-capita",
-      "importedAt": "2026-12-11T23:50:32.174Z",
+      "importedAt": "2026-12-12T22:35:15.488Z",
       "sourceUpdatedAt": "2026-07-09T23:00:00+0200",
       "series": {
         "PT": [
@@ -750,7 +750,7 @@
     },
     {
       "slug": "inflacao",
-      "importedAt": "2026-12-11T23:50:32.374Z",
+      "importedAt": "2026-12-12T22:35:15.670Z",
       "sourceUpdatedAt": "2026-12-01T11:00:00+0100",
       "series": {
         "PT": [
@@ -1467,7 +1467,7 @@
     },
     {
       "slug": "inflacao-anual",
-      "importedAt": "2026-12-11T23:50:32.570Z",
+      "importedAt": "2026-12-12T22:35:15.823Z",
       "sourceUpdatedAt": "2026-02-06T23:00:00+0100",
       "series": {
         "PT": [
@@ -1672,7 +1672,7 @@
     },
     {
       "slug": "gasoleo",
-      "importedAt": "2026-12-11T23:50:32.757Z",
+      "importedAt": "2026-12-12T22:35:16.000Z",
       "sourceUpdatedAt": "2026-12-07",
       "series": {
         "PT": [
@@ -11879,16 +11879,16 @@
         ]
       },
       "latestDaily": {
-        "date": "2026-12-10",
-        "value": 1.98,
-        "stations": 1551,
+        "date": "2026-12-11",
+        "value": 1.978,
+        "stations": 1549,
         "source": "DGEG, Preços dos Combustíveis Online",
         "sourceUrl": "https://precoscombustiveis.dgeg.gov.pt/"
       }
     },
     {
       "slug": "gasolina-95",
-      "importedAt": "2026-12-11T23:50:34.011Z",
+      "importedAt": "2026-12-12T22:35:18.199Z",
       "sourceUpdatedAt": "2026-12-07",
       "series": {
         "PT": [
@@ -22091,16 +22091,16 @@
         ]
       },
       "latestDaily": {
-        "date": "2026-12-10",
-        "value": 1.845,
-        "stations": 1660,
+        "date": "2026-12-11",
+        "value": 1.844,
+        "stations": 1658,
         "source": "DGEG, Preços dos Combustíveis Online",
         "sourceUrl": "https://precoscombustiveis.dgeg.gov.pt/"
       }
     },
     {
       "slug": "gpl-auto",
-      "importedAt": "2026-12-11T23:50:34.538Z",
+      "importedAt": "2026-12-12T22:35:18.880Z",
       "sourceUpdatedAt": "2026-12-07",
       "series": {
         "PT": [
@@ -32307,7 +32307,7 @@
         ]
       },
       "latestDaily": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "value": 1.037,
         "stations": 247,
         "source": "DGEG, Preços dos Combustíveis Online",
@@ -32316,7 +32316,7 @@
     },
     {
       "slug": "desemprego",
-      "importedAt": "2026-12-11T23:50:34.759Z",
+      "importedAt": "2026-12-12T22:35:19.061Z",
       "sourceUpdatedAt": "2026-12-02T11:00:00+0100",
       "series": {
         "PT": [
@@ -33457,7 +33457,7 @@
     },
     {
       "slug": "salario-minimo",
-      "importedAt": "2026-12-11T23:50:34.958Z",
+      "importedAt": "2026-12-12T22:35:19.221Z",
       "sourceUpdatedAt": "2026-07-31T11:00:00+0200",
       "series": {
         "PT": [
@@ -33562,7 +33562,7 @@
     },
     {
       "slug": "divida-publica",
-      "importedAt": "2026-12-11T23:50:35.154Z",
+      "importedAt": "2026-12-12T22:35:19.390Z",
       "sourceUpdatedAt": "2026-10-21T11:00:00+0200",
       "series": {
         "PT": [
@@ -33767,7 +33767,7 @@
     },
     {
       "slug": "saldo-orcamental",
-      "importedAt": "2026-12-11T23:50:35.354Z",
+      "importedAt": "2026-12-12T22:35:19.537Z",
       "sourceUpdatedAt": "2026-10-21T11:00:00+0200",
       "series": {
         "PT": [
@@ -33972,7 +33972,7 @@
     },
     {
       "slug": "juros-divida",
-      "importedAt": "2026-12-11T23:50:35.555Z",
+      "importedAt": "2026-12-12T22:35:19.691Z",
       "sourceUpdatedAt": "2026-12-07T17:00:00Z",
       "series": {
         "PT": [
@@ -34361,7 +34361,7 @@
     },
     {
       "slug": "precos-habitacao",
-      "importedAt": "2026-12-11T23:50:36.183Z",
+      "importedAt": "2026-12-12T22:35:20.403Z",
       "sourceUpdatedAt": "2026-10-01T11:00:00+0200",
       "series": {
         "PT": [
@@ -34734,7 +34734,7 @@
     },
     {
       "slug": "juro-credito-habitacao",
-      "importedAt": "2026-12-11T23:50:36.376Z",
+      "importedAt": "2026-12-12T22:35:20.550Z",
       "sourceUpdatedAt": "2026-12-02T10:30:00Z",
       "series": {
         "PT": [
@@ -35119,7 +35119,7 @@
     },
     {
       "slug": "populacao",
-      "importedAt": "2026-12-11T23:50:36.725Z",
+      "importedAt": "2026-12-12T22:35:20.882Z",
       "sourceUpdatedAt": "2026-12-10T23:00:00+0100",
       "series": {
         "PT": [
