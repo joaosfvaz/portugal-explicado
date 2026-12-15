@@ -1,7 +1,62 @@
 {
-  "importedAt": "2026-12-13T22:02:44.951Z",
+  "importedAt": "2026-12-15T02:25:31.217Z",
   "source": "https://files.diariodarepublica.pt/rss/serie1-html.xml",
   "acts": [
+    {
+      "title": "Acórdão do Supremo Tribunal Administrativo n.º 23/2026",
+      "actType": "Acórdão do Supremo Tribunal Administrativo",
+      "number": "23/2026",
+      "diarioDate": "2026-12-14",
+      "issuer": null,
+      "summary": "Supremo Tribunal Administrativo Uniformiza a Jurisprudência nos seguintes termos: A derrama estadual, a que alude o artigo 87.º-A do Código do IRC, incide sobre a parte do lucro tributável superior a € 1 500 000 sujeito e não isento de imposto sobre o rendimento das pessoas coletivas apurado por sujeitos passivos residentes em território português, incluindo a que for imputável a estabelecimentos estáveis nas regiões autónomas dos Açores e da Madeira.",
+      "url": "https://diariodarepublica.pt/dr/detalhe/acordao-supremo-tribunal-administrativo/23-2026-1204392197",
+      "pdfUrl": "https://files.diariodarepublica.pt/1s/2026/12/24000/0000900026.pdf",
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "title": "Decreto do Presidente da República n.º 172/2026",
+      "actType": "Decreto do Presidente da República",
+      "number": "172/2026",
+      "diarioDate": "2026-12-14",
+      "issuer": "Presidência da República",
+      "summary": "Homologa a exoneração e a nomeação do Vice-Chefe do Estado-Maior do Exército.",
+      "url": "https://diariodarepublica.pt/dr/detalhe/decreto-presidente-republica/172-2026-1204392193",
+      "pdfUrl": "https://files.diariodarepublica.pt/1s/2026/12/24000/0000200002.pdf",
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "title": "Decreto-Lei n.º 230/2026",
+      "actType": "Decreto-Lei",
+      "number": "230/2026",
+      "diarioDate": "2026-12-14",
+      "issuer": "Presidência do Conselho de Ministros",
+      "summary": "Altera o Decreto-Lei n.º 80-A/2023, de 6 de setembro, que define os requisitos de formação científica das áreas disciplinares dos grupos de recrutamento de docentes titulares de cursos pós-Bolonha em procedimentos de contratação de escola.",
+      "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-2026-1204392195",
+      "pdfUrl": "https://files.diariodarepublica.pt/1s/2026/12/24000/0000400006.pdf",
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "title": "Portaria n.º 564/2026/1",
+      "actType": "Portaria",
+      "number": "564/2026/1",
+      "diarioDate": "2026-12-14",
+      "issuer": "Presidência do Conselho de Ministros, Finanças e Cultura, Juventude e Desporto",
+      "summary": "Procede à segunda alteração à Portaria n.º 236-A/2024/1, de 27 de setembro, que regulamenta as condições da concessão de garantia pessoal pelo Estado para assegurar a realização de operações de crédito com vista à aquisição da primeira habitação própria permanente, prorrogando o prazo para a celebração dos contratos de crédito abrangidos pela referida garantia.",
+      "url": "https://diariodarepublica.pt/dr/detalhe/portaria/564-2026-1204392196",
+      "pdfUrl": "https://files.diariodarepublica.pt/1s/2026/12/24000/0000700008.pdf",
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "title": "Resolução da Assembleia da República n.º 306/2026",
+      "actType": "Resolução da Assembleia da República",
+      "number": "306/2026",
+      "diarioDate": "2026-12-14",
+      "issuer": "Assembleia da República",
+      "summary": "Recomenda ao Governo que promova o teletrabalho para reduzir os encargos com combustíveis.",
+      "url": "https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/306-2026-1204392194",
+      "pdfUrl": "https://files.diariodarepublica.pt/1s/2026/12/24000/0000300003.pdf",
+      "firstSeen": "2026-12-15"
+    },
     {
       "title": "Decreto do Presidente da República n.º 166/2026",
       "actType": "Decreto do Presidente da República",

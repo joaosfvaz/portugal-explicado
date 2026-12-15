@@ -1,8 +1,8 @@
 {
-  "importedAt": "2026-12-13T22:03:10.946Z",
+  "importedAt": "2026-12-15T02:26:01.169Z",
   "legislature": "XVII",
   "legislatureStart": "2025-06-03",
-  "sourceUpdatedUpTo": "2026-12-16",
+  "sourceUpdatedUpTo": "2026-12-18",
   "parties": [
     {
       "acronym": "PSD",
@@ -62,8 +62,8 @@
   ],
   "counts": {
     "em-curso": 799,
-    "aprovada": 164,
-    "publicada": 581,
+    "aprovada": 163,
+    "publicada": 582,
     "rejeitada": 899,
     "vetada": 0,
     "retirada": 30,
@@ -78,36 +78,12 @@
         "abstencao": 40
       }
     },
-    "JPP": {
-      "authored": 106,
-      "finalVotes": {
-        "favor": 264,
-        "contra": 9,
-        "abstencao": 30
-      }
-    },
     "BE": {
       "authored": 232,
       "finalVotes": {
         "favor": 190,
         "contra": 56,
         "abstencao": 42
-      }
-    },
-    "CH": {
-      "authored": 495,
-      "finalVotes": {
-        "favor": 250,
-        "contra": 20,
-        "abstencao": 35
-      }
-    },
-    "PCP": {
-      "authored": 270,
-      "finalVotes": {
-        "favor": 117,
-        "contra": 103,
-        "abstencao": 85
       }
     },
     "PAN": {
@@ -118,20 +94,20 @@
         "abstencao": 43
       }
     },
+    "JPP": {
+      "authored": 106,
+      "finalVotes": {
+        "favor": 264,
+        "contra": 9,
+        "abstencao": 30
+      }
+    },
     "L": {
       "authored": 326,
       "finalVotes": {
         "favor": 209,
         "contra": 43,
         "abstencao": 53
-      }
-    },
-    "CDS-PP": {
-      "authored": 90,
-      "finalVotes": {
-        "favor": 172,
-        "contra": 55,
-        "abstencao": 78
       }
     },
     "PSD": {
@@ -142,11 +118,35 @@
         "abstencao": 78
       }
     },
+    "CH": {
+      "authored": 495,
+      "finalVotes": {
+        "favor": 250,
+        "contra": 20,
+        "abstencao": 35
+      }
+    },
     "IL": {
       "authored": 156,
       "finalVotes": {
         "favor": 198,
         "contra": 28,
+        "abstencao": 78
+      }
+    },
+    "PCP": {
+      "authored": 270,
+      "finalVotes": {
+        "favor": 117,
+        "contra": 103,
+        "abstencao": 85
+      }
+    },
+    "CDS-PP": {
+      "authored": 90,
+      "finalVotes": {
+        "favor": 172,
+        "contra": 55,
         "abstencao": 78
       }
     }
