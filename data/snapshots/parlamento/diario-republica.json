@@ -1,7 +1,51 @@
 {
-  "importedAt": "2026-12-15T02:25:31.217Z",
+  "importedAt": "2026-12-16T02:31:41.852Z",
   "source": "https://files.diariodarepublica.pt/rss/serie1-html.xml",
   "acts": [
+    {
+      "title": "Decreto Regulamentar Regional n.º 19/2026/M",
+      "actType": "Decreto Regulamentar Regional",
+      "number": "19/2026/M",
+      "diarioDate": "2026-12-15",
+      "issuer": "Região Autónoma da Madeira - Presidência do Governo Regional",
+      "summary": "Aprova a orgânica da Direção Regional da Administração Pública.",
+      "url": "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2026-1204759033",
+      "pdfUrl": "https://files.diariodarepublica.pt/1s/2026/12/24100/0003400038.pdf",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "Portaria n.º 565/2026/1",
+      "actType": "Portaria",
+      "number": "565/2026/1",
+      "diarioDate": "2026-12-15",
+      "issuer": "Saúde",
+      "summary": "Primeira alteração à Portaria n.º 281/2026/1, de 29 de junho, que define as regras e os procedimentos aplicáveis ao pagamento de atividade assistencial em regime de produção adicional e de produção externalizada, e respetiva republicação.",
+      "url": "https://diariodarepublica.pt/dr/detalhe/portaria/565-2026-1204759030",
+      "pdfUrl": "https://files.diariodarepublica.pt/1s/2026/12/24100/0000200024.pdf",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "Portaria n.º 566/2026/1",
+      "actType": "Portaria",
+      "number": "566/2026/1",
+      "diarioDate": "2026-12-15",
+      "issuer": "Saúde",
+      "summary": "Estabelece os requisitos técnicos a que obedecem as operações integradas nos processos previstos no n.º 5 do artigo 61.º do Regulamento (UE) n.º 536/2014, do Parlamento Europeu e do Conselho, de 16 de abril de 2014, em execução do artigo 16.º da Lei n.º 9/2026, de 6 de março, relativos ao fabrico de medicamentos experimentais.",
+      "url": "https://diariodarepublica.pt/dr/detalhe/portaria/566-2026-1204759031",
+      "pdfUrl": "https://files.diariodarepublica.pt/1s/2026/12/24100/0002500030.pdf",
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "title": "Portaria n.º 567/2026/1",
+      "actType": "Portaria",
+      "number": "567/2026/1",
+      "diarioDate": "2026-12-15",
+      "issuer": "Ambiente e Energia",
+      "summary": "Procede à primeira alteração da Portaria n.º 118/2011, de 28 de março, que aprova a delimitação dos perímetros de proteção para as captações de águas subterrâneas destinadas ao abastecimento público de vários polos de captação no concelho de Alenquer.",
+      "url": "https://diariodarepublica.pt/dr/detalhe/portaria/567-2026-1204759032",
+      "pdfUrl": "https://files.diariodarepublica.pt/1s/2026/12/24100/0003100033.pdf",
+      "firstSeen": "2026-12-16"
+    },
     {
       "title": "Acórdão do Supremo Tribunal Administrativo n.º 23/2026",
       "actType": "Acórdão do Supremo Tribunal Administrativo",
