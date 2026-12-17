@@ -1,7 +1,161 @@
 {
-  "importedAt": "2026-12-16T02:31:41.852Z",
+  "importedAt": "2026-12-17T13:37:27.959Z",
   "source": "https://files.diariodarepublica.pt/rss/serie1-html.xml",
   "acts": [
+    {
+      "title": "Acórdão do Tribunal Constitucional n.º 1005/2026",
+      "actType": "Acórdão do Tribunal Constitucional",
+      "number": "1005/2026",
+      "diarioDate": "2026-12-17",
+      "issuer": "Tribunal Constitucional",
+      "summary": "Declara a inconstitucionalidade, com força obrigatória geral, da norma constante dos artigos 196.º, n.os 1 e 2, e 235.º, n.º 1, do Código da Execução das Penas e Medidas Privativas da Liberdade, interpretados no sentido da irrecorribilidade da decisão que não conceda a licença de saída jurisdicional.",
+      "url": "https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/1005-2026-1205281674",
+      "pdfUrl": "https://files.diariodarepublica.pt/1s/2026/12/24300/0005200062.pdf",
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "title": "Acórdão do Tribunal Constitucional n.º 1006/2026",
+      "actType": "Acórdão do Tribunal Constitucional",
+      "number": "1006/2026",
+      "diarioDate": "2026-12-17",
+      "issuer": "Tribunal Constitucional",
+      "summary": "Declara a inconstitucionalidade, com força obrigatória geral, da norma constante do n.º 1 do artigo 235.º do Código de Execução das Penas e Medidas Privativas da Liberdade segundo a qual não é recorrível a decisão que indefere o pedido de concessão do período de adaptação à liberdade condicional.",
+      "url": "https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/1006-2026-1205946375",
+      "pdfUrl": "https://files.diariodarepublica.pt/1s/2026/12/24300/0006300072.pdf",
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "title": "Decreto-Lei n.º 231/2026",
+      "actType": "Decreto-Lei",
+      "number": "231/2026",
+      "diarioDate": "2026-12-17",
+      "issuer": "Presidência do Conselho de Ministros",
+      "summary": "Altera o Decreto-Lei n.º 8/2017, de 9 de janeiro, que estabelece o regime jurídico aplicável aos sapadores florestais, às equipas e às brigadas de sapadores florestais no território continental português e define os apoios públicos de que estas podem beneficiar.",
+      "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2026-1205281662",
+      "pdfUrl": "https://files.diariodarepublica.pt/1s/2026/12/24300/0000300005.pdf",
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "title": "Portaria n.º 571/2026/1",
+      "actType": "Portaria",
+      "number": "571/2026/1",
+      "diarioDate": "2026-12-17",
+      "issuer": "Ambiente e Energia",
+      "summary": "Aprova a delimitação dos perímetros de proteção de 12 captações de águas subterrâneas localizadas no concelho do Alandroal.",
+      "url": "https://diariodarepublica.pt/dr/detalhe/portaria/571-2026-1205281666",
+      "pdfUrl": "https://files.diariodarepublica.pt/1s/2026/12/24300/0001600030.pdf",
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "title": "Portaria n.º 572/2026/1",
+      "actType": "Portaria",
+      "number": "572/2026/1",
+      "diarioDate": "2026-12-17",
+      "issuer": "Ambiente e Energia",
+      "summary": "Aprova a delimitação do perímetro de proteção da captação de águas subterrâneas designada por «Furo da Ilha Fria», localizada no Vimieiro, no concelho de Arraiolos.",
+      "url": "https://diariodarepublica.pt/dr/detalhe/portaria/572-2026-1205281667",
+      "pdfUrl": "https://files.diariodarepublica.pt/1s/2026/12/24300/0003100033.pdf",
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "title": "Portaria n.º 573/2026/1",
+      "actType": "Portaria",
+      "number": "573/2026/1",
+      "diarioDate": "2026-12-17",
+      "issuer": "Ambiente e Energia",
+      "summary": "Aprova a delimitação do perímetro de proteção da captação de águas subterrâneas designada por «Poço PGM1», localizada em Montemor-o-Novo, no concelho de Montemor-o-Novo.",
+      "url": "https://diariodarepublica.pt/dr/detalhe/portaria/573-2026-1205281668",
+      "pdfUrl": "https://files.diariodarepublica.pt/1s/2026/12/24300/0003400036.pdf",
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "title": "Portaria n.º 574/2026/1",
+      "actType": "Portaria",
+      "number": "574/2026/1",
+      "diarioDate": "2026-12-17",
+      "issuer": "Ambiente e Energia",
+      "summary": "Aprova a delimitação do perímetro de proteção da captação de águas subterrâneas designada por «Poço PFT2», localizada em Montemor-o-Novo, no concelho de Montemor-o-Novo.",
+      "url": "https://diariodarepublica.pt/dr/detalhe/portaria/574-2026-1205281669",
+      "pdfUrl": "https://files.diariodarepublica.pt/1s/2026/12/24300/0003700039.pdf",
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "title": "Portaria n.º 575/2026/1",
+      "actType": "Portaria",
+      "number": "575/2026/1",
+      "diarioDate": "2026-12-17",
+      "issuer": "Ambiente e Energia",
+      "summary": "Aprova a delimitação do perímetro de proteção da captação de águas subterrâneas designada por «Furo TCN5», localizada em Montemor-o-Novo, no concelho de Montemor-o-Novo.",
+      "url": "https://diariodarepublica.pt/dr/detalhe/portaria/575-2026-1205281670",
+      "pdfUrl": "https://files.diariodarepublica.pt/1s/2026/12/24300/0004000042.pdf",
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "title": "Portaria n.º 576/2026/1",
+      "actType": "Portaria",
+      "number": "576/2026/1",
+      "diarioDate": "2026-12-17",
+      "issuer": "Ambiente e Energia",
+      "summary": "Aprova a delimitação do perímetro de proteção da captação de águas subterrâneas designada por «Furo TCN2», localizada em Montemor-o-Novo, no concelho de Montemor-o-Novo.",
+      "url": "https://diariodarepublica.pt/dr/detalhe/portaria/576-2026-1205281671",
+      "pdfUrl": "https://files.diariodarepublica.pt/1s/2026/12/24300/0004300045.pdf",
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "title": "Portaria n.º 577/2026/1",
+      "actType": "Portaria",
+      "number": "577/2026/1",
+      "diarioDate": "2026-12-17",
+      "issuer": "Ambiente e Energia",
+      "summary": "Aprova a delimitação do perímetro de proteção da captação de águas subterrâneas designada por «Furo RLA1 Herdade da Albardeira», localizada em Montemor-o-Novo, no concelho de Montemor-o-Novo.",
+      "url": "https://diariodarepublica.pt/dr/detalhe/portaria/577-2026-1205281672",
+      "pdfUrl": "https://files.diariodarepublica.pt/1s/2026/12/24300/0004600048.pdf",
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "title": "Portaria n.º 578/2026/1",
+      "actType": "Portaria",
+      "number": "578/2026/1",
+      "diarioDate": "2026-12-17",
+      "issuer": "Ambiente e Energia",
+      "summary": "Aprova a delimitação do perímetro de proteção da captação de águas subterrâneas designada por «Furo IC11», localizada em Montemor-o-Novo, no concelho de Montemor-o-Novo.",
+      "url": "https://diariodarepublica.pt/dr/detalhe/portaria/578-2026-1205281673",
+      "pdfUrl": "https://files.diariodarepublica.pt/1s/2026/12/24300/0004900051.pdf",
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "title": "Resolução do Conselho de Ministros n.º 241/2026",
+      "actType": "Resolução do Conselho de Ministros",
+      "number": "241/2026",
+      "diarioDate": "2026-12-17",
+      "issuer": "Presidência do Conselho de Ministros",
+      "summary": "Aprova a 10.ª geração do «Programa Escolhas».",
+      "url": "https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/241-2026-1205281663",
+      "pdfUrl": "https://files.diariodarepublica.pt/1s/2026/12/24300/0000600011.pdf",
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "title": "Resolução do Conselho de Ministros n.º 242/2026",
+      "actType": "Resolução do Conselho de Ministros",
+      "number": "242/2026",
+      "diarioDate": "2026-12-17",
+      "issuer": "Presidência do Conselho de Ministros",
+      "summary": "Autoriza a reprogramação do financiamento do investimento nas infraestruturas do centro de ambulatório e radioterapia da Unidade Local de Saúde de Viseu Dão-Lafões, E. P. E.",
+      "url": "https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/242-2026-1205281664",
+      "pdfUrl": "https://files.diariodarepublica.pt/1s/2026/12/24300/0001200013.pdf",
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "title": "Resolução do Conselho de Ministros n.º 243/2026",
+      "actType": "Resolução do Conselho de Ministros",
+      "number": "243/2026",
+      "diarioDate": "2026-12-17",
+      "issuer": "Presidência do Conselho de Ministros",
+      "summary": "Altera a Resolução do Conselho de Ministros n.º 132/2018, de 10 de outubro, que aprova o apoio financeiro à construção, fiscalização da empreitada e aquisição de equipamento médico e hospitalar estrutural do futuro Hospital Central da Madeira.",
+      "url": "https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/243-2026-1205281665",
+      "pdfUrl": "https://files.diariodarepublica.pt/1s/2026/12/24300/0001400015.pdf",
+      "firstSeen": "2026-12-17"
+    },
     {
       "title": "Decreto Regulamentar Regional n.º 19/2026/M",
       "actType": "Decreto Regulamentar Regional",
